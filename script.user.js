@@ -1,14 +1,13 @@
 // ==UserScript==
-// @name         Task Extracter
+// @name         Equasion Extracter
 // @namespace    http://tampermonkey.net/
 // @version      2026-02-05
-// @description  try to take over the world!
-// @author       You
+// @description  try to cheat over the world!
+// @author       MaxMorfiX
 // @match        https://justclass.com.ua/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=justclass.com.ua
 // @grant        none
 // ==/UserScript==
-// ==UserScript==
 
 (function() {
     'use strict';
